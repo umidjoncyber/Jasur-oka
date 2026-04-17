@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+    <title>Glassmorphism Portfolio | Shaxsiy Web App</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="main.css" />
+  </head>
+  <body>
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+
+    <div class="container">
+      <!-- Profile Section -->
+      <div class="profile-section">
+        <div class="profile-card">
+          <div class="image-wrapper">
+            <img
+              class="circle-image"
+              id="profileImage"
+              src="./images/photo_2025-10-20_10-03-27.jpg"
+              alt="Profile"
+            />
+          </div>
+          <div class="name">Darklink group</div>
+          <div class="title">Full Stack Developer | UI/UX Enthusiast</div>
+          <div class="bio">7+ yillik tajriba | 100+ loyiha | Zamonaviy web app yaratib kelmoqdamiz</div>
+        </div>
+      </div>
+
+      <!-- Stats -->
+      <div class="stats-row">
+        <div class="stat-card">
+          <div class="stat-number">7+</div>
+          <div class="stat-label">Yillik Tajriba</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">100+</div>
+          <div class="stat-label">Loyihalar</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">100+</div>
+          <div class="stat-label">Mamnun Mijoz</div>
+        </div>
+      </div>
+
+      <!-- Portfolio Section -->
+      <h2 class="section-title">📁 Bizning Loyihalarim</h2>
+
+      <!-- Category Filter -->
+      <div class="nav-tabs">
+        <button class="nav-btn active" data-category="all">All</button>
+        <button class="nav-btn" data-category="bot-apps">Bot App</button>
+        <button class="nav-btn" data-category="mobile">Mobile</button>
+        <button class="nav-btn" data-category="design">UI/UX Design</button>
+      </div>
+
+      <!-- Portfolio Grid -->
+      <div class="portfolio-grid" id="portfolioGrid"></div>
+    </div>
+
+    <!-- Modal -->
+    <div id="modal" class="modal">
+      <div class="close-modal" id="closeModal">&times;</div>
+      <div class="modal-content" id="modalContent"></div>
+    </div>
+
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-links">
+          <a href="#" class="hover-link">Home</a>
+          <a href="bot-apps" class="hover-link">Bot apps</a>
+          <a href="#-" class="hover-link">About</a>
+          <a href="#" class="hover-link">Careers</a>
+          <a href="#" class="hover-link">Terms</a>
+          <a href="#" class="hover-link">Status</a>
+          <a href="#" class="hover-link">Help Center</a>
+        </div>
+        <div class="footer-social">
+          <a href="https://t.me/Darklink_Group" target="_blank" class="social-icon"
+            ><i class="fab fa-telegram"></i
+          ></a>
+          <a
+            href="https://www.youtube.com/@Eng_Yaxshisi"
+            target="_blank"
+            class="social-icon"
+            ><i class="fab fa-youtube"></i
+          ></a>
+          <a href="https://instagram.com/darklink_group" target="_blank" class="social-icon"
+            ><i class="fab fa-instagram"></i
+          ></a>
+
+          </a>
+        </div>
+        <div class="footer-copyright">
+          <p> © Darklink group 2026 All rights reserved</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
